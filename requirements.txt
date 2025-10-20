@@ -1,0 +1,11 @@
+requests
+colorama
+kagglehub
+matplotlib
+numpy
+pandas
+scikit-learn
+torch
+jupyter
+xgboost
+imblearn
