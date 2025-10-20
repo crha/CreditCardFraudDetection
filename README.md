@@ -15,8 +15,7 @@ I will be using the [Credit Card Fraud Detection Dataset](https://www.kaggle.com
 I will be randomly taking 980 non-fradulent transactions and 20 fradulent transactions for a total of only 1000 data points.
 One thing to note about the dataset is that the categories are anonymized and standardized except for amount, though I will be normalizing it amount anyway.
 
-My plan is to go through 3 approaches, the first one will be a standard neural network, the second one will be a gradient boosted decision tree, and the third one will be a Pipeline approach.
-autoencoders xgboost
+My plan is to go through 3 approaches, the first one will be a standard neural network, the second one will be a gradient boosted decision tree, and the third one will be a pipeline approach.
 At the end, both approaches will be tested against the entire dataset, not including the initial 1000.
 
 ## Dataset Processing
@@ -67,7 +66,7 @@ Standard Scaler normalizes all of the data, SMOTE addresses imbalanced datasets 
 On the test set it performs suspiciously well. All 196 of the non-fradulent test cases were correctly predicted and all 4 of the non-fraudlent test cases were correctly predicted.
 Let's see how it performs on the larger dataset.
 
-For class 0: precision = 0.93, recall = 0.92, f1-score = 0.91, ROC-AUC: 0.9781.
+precision = 0.93, recall = 0.92, f1-score = 0.91, ROC-AUC: 0.9781.
 The recall of class 1 of the larger dataset (Percentage of fraudulent test points predicted correctly) is 0.8313 (83% of the fraudlent test cases were predicted).
 
 283110 non-fraudulent test cases were predicted correctly, 225 were not. 236329 fraudulent test cases were predicted correctly, 47966 were not.
