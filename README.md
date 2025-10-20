@@ -13,10 +13,10 @@ thats it
 The goal is to predict which credit card transaction is fraudulent or not. The main difficulty will be in the incredibly biased dataset. 
 I will be using the [Credit Card Fraud Detection Dataset](https://www.kaggle.com/datasets/nelgiriyewithana/credit-card-fraud-detection-dataset-2023)
 I will be randomly taking 980 non-fradulent transactions and 20 fradulent transactions for a total of only 1000 data points.
-One thing to note about the dataset is that the categories are anonymized and standardized except for amount, though I will be normalizing it amount anyway.
+One thing to note about the dataset is that the categories are anonymized and standardized except for amount, though I will be normalizing all features anyway.
 
 My plan is to go through 3 approaches, the first one will be a standard neural network, the second one will be a gradient boosted decision tree, and the third one will be a pipeline approach.
-At the end, both approaches will be tested against the entire dataset, not including the initial 1000.
+At the end, all approaches will be tested against the entire dataset, not including the initial 1000.
 
 ## Dataset Processing
 
@@ -34,7 +34,9 @@ Accuracy Test Curve:
 
 Seems good right? Nope. All of its accuracy is coming from it predicting every point as non-fraudulent.
 The recall of class 1 (Percentage of fraudulent test points predicted correctly) is 0.
-We can see this when we run the model on the larger dataset. NN Test Accuracy = 0.499 and NN Test F1-score = 0.332
+We can see this when we run the model on the larger dataset. 
+
+NN Test Accuracy = 0.499 and NN Test F1-score = 0.332
 
 
 ## Gradient Boosted Decision Tree Approach
@@ -54,6 +56,7 @@ Recall:    0.7537
 F1-score:  0.8594
 
 The recall of class 1 of the larger dataset (Percentage of fraudulent test points predicted correctly) is 0.7537 (75% of the fraudlent test cases were predicted).
+
 283263 non-fraudulent test cases were predicted correctly, 72 were not. 214266 fraudulent test cases were predicted correctly, 70029 were not.
 
 
